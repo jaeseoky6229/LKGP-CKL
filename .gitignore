@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+Output/
+Data/Z24/*.mat
+_example_runs/
+_npz/
+_paper_figs/

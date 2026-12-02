@@ -1,0 +1,10 @@
+# Packages and versions used for the paper. Install PyTorch first, e.g.
+#   pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu124
+torch==2.6.0
+gpytorch==1.15.2
+linear_operator==0.6.1
+numpy==2.2.6
+scipy==1.14.1
+pandas==2.2.3
+h5py==3.12.1
+matplotlib==3.9.2
